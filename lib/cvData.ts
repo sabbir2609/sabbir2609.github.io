@@ -161,7 +161,7 @@ export const cvData = {
     {
       id: "ms-4",
       title: "Correlating Spinel–Hematite Phase Evolution with Brick-Layer Impedance and Magnetic Relaxation Dynamics in Manganese-Doped Cobalt Ferrites for High-Q Megahertz Inductor Applications",
-      status: "Submitted",
+      status: "Under Review",
       journal: "Applied Physics A",
       abstractSummary: "Mn substitution in cobalt ferrite ceramics promotes progressive spinel–hematite phase evolution, lattice expansion, and changes in microstructure and local vibrational properties. The resulting phase and interfacial modifications strongly influence electrical and magnetic relaxation, with the x = 0.50 composition exhibiting a high magnetic quality factor of 408.25 at 50 MHz, highlighting its potential for high-frequency magnetic applications."
     },
